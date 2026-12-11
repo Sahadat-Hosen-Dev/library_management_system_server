@@ -8,3 +8,5 @@ services:
       - .env
     ports:
       - "${PORT}:${PORT}"
+    env_file:
+      - .env
