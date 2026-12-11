@@ -17,12 +17,14 @@ jobs:
         uses: appleboy/ssh-action@v1.0.3
         with:
           host: ${{ secrets.SSH_HOST }}
-          username: ${{ secrets.SSH_USER }}
+          username: root
           key: ${{ secrets.SSH_KEY }}
           script: |
             cd /root/library_management_system_server
             git pull origin main
             cat > .env <<'EOF'
             PORT=${{ secrets.PORT }}
+            //Add here if new env variable use later 
+            also create secret from github -> setting
             EOF
             docker compose up -d --build
