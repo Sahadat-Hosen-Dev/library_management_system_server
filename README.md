@@ -2,60 +2,21 @@
 
 This is a **Library Management System** built with **Node.js**, **Express.js**, **MongoDB**, and **Docker**. It supports role-based access control, enabling users to browse, review, and request books, while administrators manage users, books, and reviews through protected API endpoints.
 
----
+Public url: https://www.libapi.sahadathosen.tech/api/v1
 
-## 🚀 Getting Started
-
-You can follow these instructions to set up and run the project locally using Docker.
-
-### 🧰 Prerequisites
-
-- Docker is installed and running
-- Node.js (v16 or above)
-- Git
-- A code editor (e.g., VS Code)
-
-### 🛠️ Installation
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/your-username/library-management-system.git
-   cd library-management-system
-
-2. **Install dependencies**
-   ```bash
-   npm install
-2. **Configure environment variables** Create a .env file in the root directory and add:
-   ```bash
-   PORT=4000
-   DB_CONNECTION_URL=mongodb://<username>:<password>@localhost:27017/?authSource=admin
-   DB_USERNAME=SHAHADAT
-   DB_PASSWORD=SHAHADATpass2456
-   DB_NAME=library_management_system
-   ACCESS_TOKEN_SECRET=b9c89e83b0b37973a1bfldjfldfj4rfdjflksj1d748f10a61ffdb6a5e984b92e86cfa3c0d8f
-
-2. **🐳 Docker Setup**
-   - Start Docker Desktop
-   - Start services using Docker Compose
-   ```bash
-   docker-compose up -d
-
-2. **🔧 Run the Application**
-   ```bash
-   npm run dev     # Start the server in development mode
-   npm start       # Start the server in production mode
+Check: https://www.libapi.sahadathosen.tech/health
 
 
 ### 🧪 Tech Stack
 - Backend: Node.js, Express.js
-- Database: MongoDB (via Docker)
+- Database: MongoDB
 - Authentication: JWT
 - Containerization: Docker & Docker Compose
-
-### 📜 Scripts
-- docker-compose up -d – Start MongoDB and other services via Docker
-- npm run dev – Run the app in development mode
-- npm start – Start the server in production mode
-- docker-compose down – Stop and remove containers
+- Host VPS
+- CI/CD WITH GITHUB ACTION FOR AUTO DEPLOY.
+- NGINX
+- DOMAIN SETUP
+- SSL CERTIFICATION.      
   
 ### 🔍 Overview
 - Public users can view the list of books.
